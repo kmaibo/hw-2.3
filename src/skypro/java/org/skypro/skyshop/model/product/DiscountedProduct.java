@@ -51,5 +51,4 @@ public class DiscountedProduct extends Product {
         return Objects.hash(name);
     }
 
-
 }

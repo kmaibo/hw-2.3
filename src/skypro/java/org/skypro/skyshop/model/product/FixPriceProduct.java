@@ -40,4 +40,3 @@ public class FixPriceProduct extends Product {
         return Objects.hash(name);
     }
 }
-
