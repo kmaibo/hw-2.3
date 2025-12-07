@@ -59,3 +59,4 @@ public class SearchEngine {
         return Objects.hash(catalog, currentSize);
     }
 }
+
